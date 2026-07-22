@@ -16,7 +16,7 @@ This project features a clean user interface with a Glassmorphism design, respon
 
 ## Live Demo
 
-[View Project](https://mahanahmadnia.github.io/Modern-Login-Page/)
+[View Project]https://mahanahmadnia.github.io/Modern-Login-Page/
 
 
 ---
@@ -54,6 +54,8 @@ Modern-Login-Page
 ├── style.css
 ├── images
 │   ├── bg.jpg
+│   └── screenshot.png
+│   └── screenshot.png
 │   └── screenshot.png
 └── README.md
 ```
