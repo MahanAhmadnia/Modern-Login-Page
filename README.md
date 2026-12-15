@@ -32,7 +32,6 @@ This project features a clean user interface with a Glassmorphism design, respon
 - Smooth Hover Effects
 - Clean and Organized Code
 
----
 
 ## Technologies
 
